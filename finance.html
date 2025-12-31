@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Management System</title>
+
+    <!-- Open Sans -->
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="dash.css">
+    
+</head>
+<body>
+<!-- Top Header -->
+<header class="top-header">
+    Comprehensive student management system
+</header>
+
+<!-- Wrapper -->
+<div class="header-wrapper">
+
+    <!-- Logo on border -->
+    <div class="logo-circle center-logo">
+        <img src="Images/img17.jpg" alt="Edu manage">
+        <span>Edu manage</span>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <ul class="nav-links">
+            <li><a href="home.html" >Home</a></li>
+            <li><a href="dash.html">Dashboard</a></li>
+            <li><a href="course.html">Course</a></li>
+            <li><a href="session.html">Sessions</a></li>
+            <li><a href="event.html">Events</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="about.html">About Us</a></li>
+        </ul>
+
+        
+       <div class="nav-right">
+    <i class="bi bi-bell nav-icon" id="bellIcon"></i>
+    <div class="bell-popup" id="bellPopup">
+    <span class="popup-close" id="popupClose">&times;</span>
+
+    <p class="popup-title">Attendance Alert:</p>
+    <p class="popup-text">
+        "Your attendance has fallen below 75%. Please attend upcoming classes regularly."
+    </p>
+
+    <p class="popup-title">Event Notification:</p>
+    <p class="popup-text">
+        "Cultural Fest 2025 registrations are now open! Join before Nov 10th."
+    </p>
+</div>
+    <i class="bi bi-headset nav-icon"></i>
+<div class="user-profile">
+        <img src="Images/img50.jpg" alt="User" id="profilePic" >
+         <div class="dropdown" id="dropdownMenu">
+  <div class="dropdown-header">My Profile</div>
+
+  <a href="myaccount.html">
+    <i class="bi bi-person"></i>
+    Accounts
+  </a>
+
+  <a href="home.html">
+    <i class="bi bi-house-door"></i>
+    Home
+  </a>
+
+  <a href="dash.html">
+    <i class="bi bi-speedometer2"></i>
+    Dashboard
+  </a>
+
+  <a href="event.html">
+    <i class="bi bi-calendar-event"></i>
+    Events
+  </a>
+
+  <a href="finance.html">
+    <i class="bi bi-bar-chart"></i>
+    Finance
+  </a>
+
+  <!-- LOGOUT BUTTON -->
+  <button class="logout-btn" onclick="logoutUser()">
+    <i class="bi bi-box-arrow-right"></i>
+    Logout
+  </button>
+</div>
+   
+
+        <span>Ravi</span>
+        <i class="bi bi-caret-down-fill"></i>
+
+       
+
+    
+    
+</div>
+   
+    </nav>
+
+</div>
+
+
+<div class="dashboard-layout">
+
+    <!-- Sidebar -->
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <h2 class="brand">Edu Track</h2>
+
+        <ul class="menu">
+            <li >
+                <i class="bi bi-grid"></i>
+                <span>Dashboard</span>
+            </li>
+            <li>
+                <i class="bi bi-book"></i>
+                <span onclick="window.location.href='course.html'">My Courses</span>
+            </li>
+            <li>
+                <i class="bi bi-calendar"></i>
+                <span onclick="window.location.href='session.html'">Schedule</span>
+            </li>
+            <li>
+                <i class="bi bi-check-square"></i>
+                <span onclick="window.location.href='attendance.html'">Attendance</span>
+            </li>
+            <li>
+                <i class="bi bi-pencil-square"></i>
+                <span onclick="window.location.href='assignment.html'">Assignments</span>
+            </li>
+            <li class="active">
+                <i class="bi bi-cash-stack"></i>
+                <span onclick="window.location.href='finance.html'">Finance Details</span>
+            </li>
+            <li>
+                <i class="bi bi-mortarboard"></i>
+                <span onclick="window.location.href='exam.html'">Exam and Grades</span>
+            </li>
+        </ul>
+
+        <div class="sidebar-footer">
+            <div class="user">
+                <img src="Images/img50.jpg" alt="User">
+                <div>
+                    <strong>Mikejohn</strong>
+                    <p>Mike@gmail.com</p>
+                </div>
+            </div>
+
+            <button class="logout" onclick="window.location.href='home.html'">Logout</button>
+        </div>
+    </aside>
+  <!-- RIGHT SIDE -->
+    <div class="right-area">
+
+        <!-- TOP BAR -->
+        <div class="top-bar">
+            <div>
+                <h2>Financial Transaction Details</h2>
+                <p>Here's what's happening with your Financial year.</p>
+            </div>
+
+            <div class="search-box">
+                <i class="bi bi-search"></i>
+                <input type="text" placeholder="Search Information">
+            </div>
+        </div>
+
+        <!-- CONTENT -->
+       
+<div class="attendance-banner">
+    <img src="Images/fin.png" alt="Attendance Overview">
+</div>
+
+</div>
+</div>
+
+<!--Footer-->
+<footer class="footer">
+    <div class="footer-top">
+
+        <!-- LEFT -->
+        <div class="footer-col brand">
+            <div class="brand-row">
+                <img src="Images/log.png" alt="EduManage Logo">
+                <h3>EduManage</h3>
+            </div>
+            <p>
+                Modern student management system for
+                educational institutions.
+            </p>
+        </div>
+
+        <!-- MIDDLE 1 -->
+        <div class="footer-col">
+            <h4>Home</h4>
+            <ul>
+                <li><a href="#">Dashboard</a></li>
+                <li><a href="#">Contact</a></li>
+                <li><a href="#">About us</a></li>
+                <li><a href="#">Event</a></li>
+            </ul>
+        </div>
+
+        <!-- MIDDLE 2 -->
+        <div class="footer-col">
+            <h4>Support</h4>
+            <ul>
+                <li><a href="#">Help Center</a></li>
+                <li><a href="#">FAQ</a></li>
+                <li><a href="#">Status</a></li>
+            </ul>
+        </div>
+
+        <!-- RIGHT -->
+        <div class="footer-col">
+            <h4>Follow Us On :</h4>
+            <div class="social-icons">
+                <a href="#"><i class="bi bi-youtube"></i></a>
+                <a href="#"><i class="bi bi-google"></i></a>
+                <a href="#"><i class="bi bi-facebook"></i></a>
+                <a href="#"><i class="bi bi-twitter"></i></a>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- DIVIDER -->
+    <div class="footer-divider"></div>
+
+    <!-- BOTTOM -->
+    <div class="footer-bottom">
+        © 2025 EduManage. All rights reserved.
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+.attendance-banner {
+    margin-top: 25px;
+   
+    border-radius: 18px;
+    padding: 10px;
+ 
+}
+
+.attendance-banner img {
+    width: 95%;
+    height: auto;
+    border-radius: 14px;
+    display: block;
+}

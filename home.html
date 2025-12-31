@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Management System</title>
+
+    <!-- Open Sans -->
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="dash.css">
+</head>
+<body>
+
+<!-- Top Header -->
+<header class="top-header">
+    Comprehensive student management system
+</header>
+
+<!-- Wrapper -->
+<div class="header-wrapper">
+
+    <!-- Logo on border -->
+    <div class="logo-circle center-logo">
+        <img src="Images/img17.jpg" alt="Edu manage">
+        <span>Edu manage</span>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <ul class="nav-links">
+            <li><a href="home.html" class="active">Home</a></li>
+            <li><a href="dash.html">Dashboard</a></li>
+            <li><a href="course.html">Course</a></li>
+            <li><a href="session.html">Sessions</a></li>
+            <li><a href="event.html">Events</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="about.html">About Us</a></li>
+        </ul>
+
+        
+       <div class="nav-right">
+    <i class="bi bi-bell nav-icon" id="bellIcon"></i>
+    <div class="bell-popup" id="bellPopup">
+    <span class="popup-close" id="popupClose">&times;</span>
+
+    <p class="popup-title">Attendance Alert:</p>
+    <p class="popup-text">
+        "Your attendance has fallen below 75%. Please attend upcoming classes regularly."
+    </p>
+
+    <p class="popup-title">Event Notification:</p>
+    <p class="popup-text">
+        "Cultural Fest 2025 registrations are now open! Join before Nov 10th."
+    </p>
+</div>
+    <i class="bi bi-headset nav-icon"></i>
+
+    <div class="user-profile">
+        <img src="Images/img50.jpg" alt="User" id="profilePic" >
+        
+         <div class="dropdown" id="dropdownMenu">
+  <div class="dropdown-header">My Profile</div>
+
+  <a href="myaccount.html">
+    <i class="bi bi-person"></i>
+    Accounts
+  </a>
+
+  <a href="home.html">
+    <i class="bi bi-house-door"></i>
+    Home
+  </a>
+
+  <a href="dash.html">
+    <i class="bi bi-speedometer2"></i>
+    Dashboard
+  </a>
+
+  <a href="event.html">
+    <i class="bi bi-calendar-event"></i>
+    Events
+  </a>
+
+  <a href="finance.html">
+    <i class="bi bi-bar-chart"></i>
+    Finance
+  </a>
+
+  <!-- LOGOUT BUTTON -->
+  <button class="logout-btn" onclick="logoutUser()">
+    <i class="bi bi-box-arrow-right"></i>
+    Logout
+  </button>
+</div>
+
+        <span>Ravi</span>
+        <i class="bi bi-caret-down-fill"></i>
+
+       
+
+    </div>
+    
+</div>
+   
+    </nav>
+
+</div>
+
+<div class="top-bar-1">
+    <h1>The #1 Platform for Modern Schools</h1>
+
+    <div class="search-box">
+        <!-- Exact search icon -->
+        <svg class="search-icon" width="20" height="20" viewBox="0 0 24 24">
+            <circle cx="11" cy="11" r="7"
+                stroke="black" stroke-width="2" fill="none"/>
+            <line x1="16.5" y1="16.5" x2="22" y2="22"
+                stroke="black" stroke-width="2"
+                stroke-linecap="round"/>
+        </svg>
+        <input type="text" placeholder="Events Information">
+
+        
+    </div>
+</div>
+<div class="page-bg">
+    <section class="hero white-box">
+        <div class="hero-container">
+
+            <!-- LEFT CONTENT -->
+            <div class="hero-content">
+                <h1 class="blink-text">Streamline Your School Management</h1>
+
+                <p>
+                    EduFlow provides an all-in-one solution to manage student data,
+                    track academic progress, and enhance communication between teachers,
+                    students, and parents.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="#" class="btn-primary">Go to Dashboard Now</a>
+                    <a href="#" class="enquiry">Enquiry <span>➝</span></a>
+                </div>
+            </div>
+
+            <!-- RIGHT IMAGE -->
+            <div class="hero-image">
+                <img src="Images/img6.jpg">
+                <img src="Images/img7.png">
+            </div>
+
+        </div>
+    </section>
+</div>
+<section class="screenshot-section">
+    <img src="Images/Screenshot 2025-12-30 160914.png" alt="Features Screenshot">
+</section>
+
+<section class="stats-section">
+    <div class="stats-container">
+
+        <div class="stat-card">
+            <div class="stat-top">
+                <div class="stat-icon blue">📘</div>
+                <span class="stat-badge green">+2 new</span>
+            </div>
+            <h2>6</h2>
+            <span class="stat-sub green-text">Current</span>
+            <p>Courses in Progress</p>
+        </div>
+
+        <div class="stat-card">
+            <div class="stat-top">
+                <div class="stat-icon blue">⏱️</div>
+                <span class="stat-badge gray">Total</span>
+            </div>
+            <h2>85%</h2>
+            <span class="stat-sub green-text">Current</span>
+            <p>Attendance Rate</p>
+        </div>
+
+        <div class="stat-card">
+            <div class="stat-top">
+                <div class="stat-icon blue">⭐</div>
+                <span class="stat-badge green">+0.2</span>
+            </div>
+            <h2>3.8</h2>
+            <span class="stat-sub green-text">Current</span>
+            <p>CGPA</p>
+        </div>
+
+        <div class="stat-card">
+            <div class="stat-top">
+                <div class="stat-icon green">✔</div>
+                <span class="stat-badge yellow">2 Pending</span>
+            </div>
+            <h2>12</h2>
+            <span class="stat-sub green-text">Current</span>
+            <p>Completed Tasks</p>
+        </div>
+
+    </div>
+</section>
+<section class="dashboard-section">
+  <div class="dashboard-container">
+
+    <!-- LEFT : COURSES -->
+    <div class="course-list">
+        
+     <div class="course-card">
+  <div class="course-header">
+    <img src="Images/al.png" class="course-icon" alt="Algorithms">
+
+    <div>
+      <div class="course-title">Advanced Algorithms</div>
+      <small>Prof. Sarah Jenkins • Mon, Wed 10:00 AM</small>
+    </div>
+  </div>
+
+  <div class="progress">
+    <div class="bar" style="width:75%"></div>
+  </div>
+  <span class="percent">75%</span>
+</div>
+
+     <div class="course-card">
+  <div class="course-header">
+    <img src="Images/db.png" class="course-icon" alt="Database">
+
+    <div>
+      <div class="course-title">Database Systems</div>
+      <small>Prof. Michael Chen • Tue, Thu 02:00 PM</small>
+    </div>
+  </div>
+
+  <div class="progress">
+    <div class="bar" style="width:75%"></div>
+  </div>
+  <span class="percent">75%</span>
+</div>
+
+     <div class="course-card">
+  <div class="course-header">
+    <img src="Images/UI.png" class="course-icon" alt="UI Design">
+
+    <div>
+      <div class="course-title">User Interface Design</div>
+      <small>Prof. Emily Ross • Fri 09:00 AM</small>
+    </div>
+  </div>
+
+  <div class="progress">
+    <div class="bar" style="width:75%"></div>
+  </div>
+  <span class="percent">75%</span>
+</div>
+
+    </div>
+
+    <!-- CENTER : SCHEDULE -->
+    <div class="schedule" >
+      <h3>Today's Schedule</h3>
+
+      <div class="event green">
+        <span>09:00 AM - 10:30 AM</span>
+        <strong>UI Design Workshop</strong>
+        <small>📍 Room 302, Design Wing</small>
+      </div>
+
+      <div class="event blue">
+        <span>09:00 AM - 10:30 AM</span>
+        <strong>Database Lab</strong>
+        <small>📍 Computer Lab 4</small>
+      </div>
+
+      <div class="event gray">
+        <span>02:00 PM - 03:30 PM</span>
+        <strong>Lunch Break</strong>
+        <small>☕ Cafeteria</small>
+      </div>
+    </div>
+
+    <!-- RIGHT : ASSIGNMENTS -->
+    <div class="assignments">
+      <h3>Assignments Due</h3>
+
+      <div class="assign-card">
+        <strong>Algorithm Analysis Report</strong>
+        <span>Due in 2 days</span>
+        <label class="tag red">High</label>
+      </div>
+
+      <button class="submit-btn">Submit now</button>
+
+      <div class="assign-card">
+        <strong>UX Case Study</strong>
+        <span>Due in 2 days</span>
+        <label class="tag yellow">Medium</label>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="academic-performance">
+    <img src="Images/graph.png" alt="Academic Performance Chart">
+</section>
+<section class="stats-image-section">
+    <div class="stats-overlay">
+
+        <div class="stats-container">
+
+            <div class="stat-item">
+                <h2>10K+</h2>
+                <p>Active Students</p>
+            </div>
+
+            <div class="stat-item">
+                <h2>500+</h2>
+                <p>Institutions</p>
+            </div>
+
+            <div class="stat-item">
+                <h2>98%</h2>
+                <p>Satisfaction Rate</p>
+            </div>
+
+            <div class="stat-item">
+                <h2>24/7</h2>
+                <p>Support</p>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<section class="testimonials">
+    <h2>What Our Users Say</h2>
+    <p class="sub-text">Trusted by educational institutions worldwide</p>
+
+    <div class="testimonial-grid">
+
+        <div class="testimonial-card">
+            <div class="stars">★★★★★</div>
+            <img src="Images/img28.jpg" class="user-img">
+
+            <p class="quote">
+                "EduManage has transformed how we handle student data.
+                It's intuitive, powerful, and saves us countless hours every week."
+            </p>
+
+            <h4>Dr. Sarah Johnson</h4>
+            <span>Dean, Springfield University</span>
+        </div>
+
+        <div class="testimonial-card">
+            <div class="stars">★★★★★</div>
+            <img src="Images/img39.jpg" class="user-img">
+
+            <p class="quote">
+                "The attendance tracking and grade management features
+                are game-changers. Highly recommend for any institution."
+            </p>
+
+            <h4>Dr. Matt Henry</h4>
+            <span>Principal, Riverside Academy</span>
+        </div>
+
+        <div class="testimonial-card">
+            <div class="stars">★★★★★</div>
+            <img src="Images/img50.jpg" class="user-img">
+
+            <p class="quote">
+                "Outstanding support and constant improvements.
+                EduManage grows with our needs and adapts perfectly."
+            </p>
+
+            <h4>Dr. James Anderson</h4>
+            <span>Administrator, Central College</span>
+        </div>
+
+    </div>
+</section>
+
+<section class="cta-section">
+    <div class="cta-container">
+        <h2>Ready to Transform Your Institution?</h2>
+        <p>
+            Join thousands of institutions already using EduManage
+            to streamline their operations.
+        </p>
+        <a href="#" class="cta-btn">Get started</a>
+    </div>
+</section>
+
+<!--FAQ-->
+<section class="faq-section">
+    <h2 class="faq-title">FAQ</h2>
+
+    <div class="faq-container">
+
+        <div class="faq-item">
+            <div class="faq-question">
+                <span>Q1. What is EduTrack?</span>
+                <span class="arrow">⌄</span>
+            </div>
+            <div class="faq-answer">
+                EduTrack is an all-in-one student management system designed to help
+                schools, colleges, and training centers manage student records,
+                attendance, courses, and communication efficiently.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">
+                <span>Q2. Who can use EduTrack?</span>
+                <span class="arrow">⌄</span>
+            </div>
+            <div class="faq-answer">
+                EduTrack can be used by schools, colleges, universities,
+                training institutes, teachers, and administrators.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">
+                <span>Q3. Is EduTrack cloud-based?</span>
+                <span class="arrow">⌄</span>
+            </div>
+            <div class="faq-answer">
+                Yes, EduTrack is a fully cloud-based platform accessible
+                from anywhere with an internet connection.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">
+                <span>Q4. Can I track attendance and grades online?</span>
+                <span class="arrow">⌄</span>
+            </div>
+            <div class="faq-answer">
+                Yes, EduTrack allows real-time attendance tracking
+                and online grade management.
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!--Footer-->
+<footer class="footer">
+    <div class="footer-top">
+
+        <!-- LEFT -->
+        <div class="footer-col brand">
+            <div class="brand-row">
+                <img src="Images/log.png" alt="EduManage Logo">
+                <h3>EduManage</h3>
+            </div>
+            <p>
+                Modern student management system for
+                educational institutions.
+            </p>
+        </div>
+
+        <!-- MIDDLE 1 -->
+        <div class="footer-col">
+            <h4>Home</h4>
+            <ul>
+                <li><a href="#">Dashboard</a></li>
+                <li><a href="#">Contact</a></li>
+                <li><a href="#">About us</a></li>
+                <li><a href="#">Event</a></li>
+            </ul>
+        </div>
+
+        <!-- MIDDLE 2 -->
+        <div class="footer-col">
+            <h4>Support</h4>
+            <ul>
+                <li><a href="#">Help Center</a></li>
+                <li><a href="#">FAQ</a></li>
+                <li><a href="#">Status</a></li>
+            </ul>
+        </div>
+
+        <!-- RIGHT -->
+        <div class="footer-col">
+            <h4>Follow Us On :</h4>
+            <div class="social-icons">
+                <a href="#"><i class="bi bi-youtube"></i></a>
+                <a href="#"><i class="bi bi-google"></i></a>
+                <a href="#"><i class="bi bi-facebook"></i></a>
+                <a href="#"><i class="bi bi-twitter"></i></a>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- DIVIDER -->
+    <div class="footer-divider"></div>
+
+    <!-- BOTTOM -->
+    <div class="footer-bottom">
+        © 2025 EduManage. All rights reserved.
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

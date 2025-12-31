@@ -1,0 +1,136 @@
+*{
+  box-sizing:border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+  background:#fff;
+ 
+}
+
+.events-layout{
+  display:flex;
+  gap:30px;
+  margin-top: 20px;
+   padding:30px;
+}
+
+/* LEFT CARDS */
+.cards-grid{
+  width:65%;
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:25px;
+}
+
+.event-card{
+  background:#fff;
+  border-radius:14px;
+  overflow:hidden;
+  box-shadow:0 6px 16px rgba(0,0,0,0.15);
+}
+
+.event-card img{
+  width:100%;
+  height:180px;
+  object-fit:cover;
+}
+
+.card-body{
+  padding:15px;
+}
+
+.card-body h3{
+  font-size:16px;
+  margin:0;
+}
+
+.card-body p{
+  font-size:13px;
+  color:#777;
+  margin:6px 0;
+}
+
+.card-body span{
+  font-size:12px;
+  color:#333;
+}
+
+/* RIGHT PANEL */
+.right-panel{
+  width:35%;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+}
+
+/* CALENDAR */
+.calendar-box{
+  background:#0b4dff;
+  color:#fff;
+  width:100%;
+  padding:25px;
+  border-radius:20px;
+}
+
+.cal-header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.cal-days,
+.cal-dates{
+  display:grid;
+  grid-template-columns:repeat(7,1fr);
+  text-align:center;
+  margin-top:15px;
+}
+
+.cal-days span{
+  font-size:13px;
+}
+
+.cal-dates span{
+  padding:8px;
+  font-size:14px;
+}
+
+.cal-dates .active{
+  border:2px solid #fff;
+  border-radius:50%;
+}
+
+.calendar-box button{
+  margin-top:20px;
+  width:100%;
+  padding:12px;
+  border:none;
+  border-radius:10px;
+  background:#fff;
+  font-weight:600;
+  cursor:pointer;
+}
+
+/* IMAGE */
+.kids-img{
+  margin-top:15px;
+}
+
+.kids-img img{
+  width:360px;
+}
+.event-card{
+  transition: all 0.3s ease;
+}
+
+.event-card:hover{
+  background:#4e7df2;   /* exact blue */
+  transform: translateY(-4px);
+}
+
+.event-card:hover h3,
+.event-card:hover p,
+.event-card:hover span{
+  color:#fff;
+}

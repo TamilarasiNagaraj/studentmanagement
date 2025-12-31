@@ -1,0 +1,123 @@
+
+/* SECTION */
+.contact-section{
+  text-align:center;
+}
+
+.contact-title{
+  font-size:22px;
+  margin-bottom:10px;
+}
+
+.contact-subtitle{
+  color:#0b4dff;
+  margin-bottom:30px;
+}
+
+/* MAIN CARD */
+.contact-card{
+  max-width:1100px;
+  margin:auto;
+  background:#fff;
+  border-top-right-radius:20px;
+   border-bottom-left-radius:20px;
+  box-shadow:0 6px 20px rgba(0,0,0,0.15);
+  display:flex;
+  overflow:hidden;
+  height: 500px;
+}
+
+/* FORM */
+.contact-form{
+  width:40%;
+  padding:30px;
+  text-align:left;
+}
+
+.contact-form h3{
+  margin-bottom:20px;
+}
+
+.contact-form label{
+  display:block;
+  font-size:14px;
+  margin-bottom:6px;
+}
+
+.contact-form input,
+.contact-form textarea{
+  width:100%;
+  padding:12px;
+  border:none;
+  border-radius:10px;
+  box-shadow:0 3px 8px rgba(0,0,0,0.2);
+  margin-bottom:20px;
+  outline:none;
+}
+
+.contact-form textarea{
+  height:90px;
+  resize:none;
+}
+
+.contact-form button{
+  background:#0b4dff;
+  color:#fff;
+  border:none;
+  padding:10px 25px;
+  border-radius:8px;
+  cursor:pointer;
+  margin-left: 130px;
+}
+
+/* IMAGE */
+.contact-image{
+  width:60%;
+  background:#f7f7f7;
+}
+
+.contact-image img{
+  width:100%;
+  height:80%;
+  object-fit:cover;
+}
+.info-card{
+  max-width:1100px;
+  margin:30px auto;
+  background:#0b4dff;
+  padding:25px 30px;
+  
+  display:flex;
+  justify-content:space-between;
+  box-shadow:0 5px 15px rgba(0,0,0,0.3);
+  animation: blueBlink 1.4s infinite alternate;
+}
+
+/* BLINK EFFECT */
+@keyframes blueBlink{
+  from{ background:#0b4dff; }
+  to{ background:#fff; }
+}
+
+.info-box{
+  display:flex;
+  gap:10px;
+  align-items:flex-start;
+  color:#000;
+  width:33%;
+}
+
+.info-box strong{
+  font-size:23px;
+  display:block;
+}
+
+.info-box p{
+  margin:5px 0 0;
+  font-size:21px;
+}
+
+.icon{
+  font-size:21px;
+  margin-top:3px;
+}

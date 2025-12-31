@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Management System</title>
+
+    <!-- Open Sans -->
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="dash.css">
+    <link rel="stylesheet" href="course.css">
+</head>
+<body>
+
+<!-- Top Header -->
+<header class="top-header">
+    Comprehensive student management system
+</header>
+
+<!-- Wrapper -->
+<div class="header-wrapper">
+
+    <!-- Logo on border -->
+    <div class="logo-circle center-logo">
+        <img src="Images/img17.jpg" alt="Edu manage">
+        <span>Edu manage</span>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <ul class="nav-links">
+            <li><a href="home.html" >Home</a></li>
+            <li><a href="dash.html">Dashboard</a></li>
+            <li><a href="course.html" class="active">Course</a></li>
+            <li><a href="session.html">Sessions</a></li>
+            <li><a href="event.html">Events</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="about.html">About Us</a></li>
+        </ul>
+
+        
+       <div class="nav-right">
+    <i class="bi bi-bell nav-icon" id="bellIcon"></i>
+    <div class="bell-popup" id="bellPopup">
+    <span class="popup-close" id="popupClose">&times;</span>
+
+    <p class="popup-title">Attendance Alert:</p>
+    <p class="popup-text">
+        "Your attendance has fallen below 75%. Please attend upcoming classes regularly."
+    </p>
+
+    <p class="popup-title">Event Notification:</p>
+    <p class="popup-text">
+        "Cultural Fest 2025 registrations are now open! Join before Nov 10th."
+    </p>
+</div>
+    <i class="bi bi-headset nav-icon"></i>
+<div class="user-profile">
+        <img src="Images/img50.jpg" alt="User" id="profilePic" >
+         <div class="dropdown" id="dropdownMenu">
+  <div class="dropdown-header">My Profile</div>
+
+  <a href="myaccount.html">
+    <i class="bi bi-person"></i>
+    Accounts
+  </a>
+
+  <a href="home.html">
+    <i class="bi bi-house-door"></i>
+    Home
+  </a>
+
+  <a href="dash.html">
+    <i class="bi bi-speedometer2"></i>
+    Dashboard
+  </a>
+
+  <a href="event.html">
+    <i class="bi bi-calendar-event"></i>
+    Events
+  </a>
+
+  <a href="finance.html">
+    <i class="bi bi-bar-chart"></i>
+    Finance
+  </a>
+
+  <!-- LOGOUT BUTTON -->
+  <button class="logout-btn" onclick="logoutUser()">
+    <i class="bi bi-box-arrow-right"></i>
+    Logout
+  </button>
+</div>
+   
+
+        <span>Ravi</span>
+        <i class="bi bi-caret-down-fill"></i>
+
+       
+
+    
+    
+</div>
+   
+    </nav>
+
+</div>
+
+
+<div class="dashboard-layout">
+
+    <!-- Sidebar -->
+     <!-- Sidebar -->
+    <aside class="sidebar">
+        <h2 class="brand">Edu Track</h2>
+
+        <ul class="menu">
+            <li >
+                <i class="bi bi-grid"></i>
+                <span>Dashboard</span>
+            </li>
+            <li class="active">
+                <i class="bi bi-book"></i>
+                <span onclick="window.location.href='course.html'">My Courses</span>
+            </li>
+            <li>
+                <i class="bi bi-calendar"></i>
+                <span onclick="window.location.href='session.html'">Schedule</span>
+            </li>
+            <li>
+                <i class="bi bi-check-square"></i>
+                <span onclick="window.location.href='attendance.html'">Attendance</span>
+            </li>
+            <li>
+                <i class="bi bi-pencil-square"></i>
+                <span onclick="window.location.href='assignment.html'">Assignments</span>
+            </li>
+            <li>
+                <i class="bi bi-cash-stack"></i>
+                <span onclick="window.location.href='finance.html'">Finance Details</span>
+            </li>
+            <li>
+                <i class="bi bi-mortarboard"></i>
+                <span onclick="window.location.href='exam.html'">Exam and Grades</span>
+            </li>
+        </ul>
+
+        <div class="sidebar-footer">
+            <div class="user">
+                <img src="Images/img50.jpg" alt="User">
+                <div>
+                    <strong>Mikejohn</strong>
+                    <p>Mike@gmail.com</p>
+                </div>
+            </div>
+
+            <button class="logout" onclick="window.location.href='home.html'">Logout</button>
+        </div>
+    </aside>
+  <!-- RIGHT SIDE -->
+    <div class="right-area">
+
+        <!-- TOP BAR -->
+        <div class="top-bar">
+            <div>
+                <h2>My Learnings</h2>
+                <p>Here's what's happening with your studies today.</p>
+            </div>
+
+            <div class="search-box">
+                <i class="bi bi-search"></i>
+                <input type="text" placeholder="Search Information">
+            </div>
+        </div>
+
+        <!-- CONTENT -->
+       
+<div class="exact-stats">
+
+    <div class="exact-card">
+        <div class="card-top">
+            <p>In Progress</p>
+            <div class="icon blue">
+                <i class="bi bi-arrow-repeat"></i>
+            </div>
+        </div>
+        <h3>4 <span>Courses</span></h3>
+    </div>
+
+    <div class="exact-card">
+        <div class="card-top">
+            <p>Completed</p>
+            <div class="icon green">
+                <i class="bi bi-check-circle"></i>
+            </div>
+        </div>
+        <h3>12 <span>Courses</span></h3>
+    </div>
+
+    <div class="exact-card">
+        <div class="card-top">
+            <p>Certificates</p>
+            <div class="icon purple">
+                <i class="bi bi-award"></i>
+            </div>
+        </div>
+        <h3>7 <span>Earned</span></h3>
+    </div>
+
+    <div class="exact-card">
+        <div class="card-top">
+            <p>Hours Spent</p>
+            <div class="icon sky">
+                <i class="bi bi-clock"></i>
+            </div>
+        </div>
+        <h3>142h <span>30m</span></h3>
+    </div>
+
+</div>
+
+
+<div class="continue-learning-exact">
+
+    <!-- Header -->
+    <div class="clx-header">
+        <div>
+            <h3>Continue Learning</h3>
+            <p>Pick up where you left off</p>
+        </div>
+
+        <div class="clx-time">
+            <i class="bi bi-clock"></i>
+            <span>2h 15m left</span>
+        </div>
+    </div>
+
+    <!-- Body -->
+    <div class="clx-body">
+
+        <!-- Image -->
+        <div class="clx-image">
+            <img src="Images/38d74327cf5356b118e2bf28b0594d61c7c690bd.png" alt="Course">
+            <div class="clx-play">
+                <i class="bi bi-play-fill"></i>
+            </div>
+        </div>
+
+        <!-- Content -->
+        <div class="clx-content">
+
+            <span class="clx-tag">UI/UX Design</span>
+
+            <h4>Advanced Prototyping in Figma</h4>
+
+            <p class="clx-desc">
+                Master interactive components, variables, and advanced
+                animation techniques to build realistic prototypes.
+            </p>
+
+            <p class="clx-progress-text">Progress (Module 3/8)</p>
+
+            <div class="clx-progress-row">
+                <div class="clx-progress-bar">
+                    <div class="clx-progress-fill"></div>
+                </div>
+                <span class="clx-percent">75%</span>
+            </div>
+
+        </div>
+    </div>
+
+</div>
+
+
+
+
+    </div>
+</div>
+
+<!-- MY COURSES SECTION -->
+<div class="my-courses-section">
+
+    <!-- Header -->
+    <div class="my-courses-header">
+        <h2>My Courses</h2>
+
+        <div class="course-filters">
+            <button class="active">All</button>
+            <button>Active</button>
+            <button>Completed</button>
+        </div>
+    </div>
+
+    <!-- Course Cards -->
+    <div class="course-grid">
+
+        <!-- CARD 1 -->
+        <div class="course-card">
+            <div class="course-image">
+                <img src="Images/632f4d99af5c8baee79fe2f5dd4e5da10ea333cd.png">
+                <span class="rating">4.8 ⭐</span>
+            </div>
+
+            <a class="category">Development</a>
+            <h3>Full Stack Python Bootcamp</h3>
+
+            <div class="instructor">
+                <img src="Images/img39.jpg">
+                <span>Dr. Angela Yu</span>
+            </div>
+
+            <div class="progress-bar">
+                <div class="progress-fill" style="width:32%"></div>
+            </div>
+
+            <div class="progress-info">
+                <span>32% Complete</span>
+                <span>45/120 Lessons</span>
+            </div>
+        </div>
+
+        <!-- CARD 2 -->
+        <div class="course-card">
+            <div class="course-image">
+                <img src="Images/f7165ee51be6fd7cc07d62f1e3ae955b6ea6b8d1.png">
+                <span class="rating">4.9 ⭐</span>
+            </div>
+
+            <a class="category marketing">Marketing</a>
+            <h3>Digital Marketing Masterclass</h3>
+
+            <div class="instructor">
+                <img src="Images/img39.jpg">
+                <span>Dr. Angela Yu</span>
+            </div>
+
+            <div class="progress-bar">
+                <div class="progress-fill" style="width:32%"></div>
+            </div>
+
+            <div class="progress-info">
+                <span>32% Complete</span>
+                <span>45/120 Lessons</span>
+            </div>
+        </div>
+
+        <!-- CARD 3 -->
+        <div class="course-card">
+            <div class="course-image">
+                <img src="Images/632f4d99af5c8baee79fe2f5dd4e5da10ea333cd.png">
+                <span class="rating">4.8 ⭐</span>
+            </div>
+
+            <a class="category">Development</a>
+            <h3>Full Stack Python Bootcamp</h3>
+
+            <div class="instructor">
+                <img src="Images/img39.jpg">
+                <span>Dr. Angela Yu</span>
+            </div>
+
+            <div class="progress-bar">
+                <div class="progress-fill" style="width:32%"></div>
+            </div>
+
+            <div class="progress-info">
+                <span>32% Complete</span>
+                <span>45/120 Lessons</span>
+            </div>
+        </div>
+
+    </div>
+</div>
+<!--Footer-->
+<footer class="footer">
+    <div class="footer-top">
+
+        <!-- LEFT -->
+        <div class="footer-col brand">
+            <div class="brand-row">
+                <img src="Images/log.png" alt="EduManage Logo">
+                <h3>EduManage</h3>
+            </div>
+            <p>
+                Modern student management system for
+                educational institutions.
+            </p>
+        </div>
+
+        <!-- MIDDLE 1 -->
+        <div class="footer-col">
+            <h4>Home</h4>
+            <ul>
+                <li><a href="#">Dashboard</a></li>
+                <li><a href="#">Contact</a></li>
+                <li><a href="#">About us</a></li>
+                <li><a href="#">Event</a></li>
+            </ul>
+        </div>
+
+        <!-- MIDDLE 2 -->
+        <div class="footer-col">
+            <h4>Support</h4>
+            <ul>
+                <li><a href="#">Help Center</a></li>
+                <li><a href="#">FAQ</a></li>
+                <li><a href="#">Status</a></li>
+            </ul>
+        </div>
+
+        <!-- RIGHT -->
+        <div class="footer-col">
+            <h4>Follow Us On :</h4>
+            <div class="social-icons">
+                <a href="#"><i class="bi bi-youtube"></i></a>
+                <a href="#"><i class="bi bi-google"></i></a>
+                <a href="#"><i class="bi bi-facebook"></i></a>
+                <a href="#"><i class="bi bi-twitter"></i></a>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- DIVIDER -->
+    <div class="footer-divider"></div>
+
+    <!-- BOTTOM -->
+    <div class="footer-bottom">
+        © 2025 EduManage. All rights reserved.
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

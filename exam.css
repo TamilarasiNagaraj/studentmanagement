@@ -1,0 +1,121 @@
+/* Dashboard cards */
+.stats-cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    margin-top: 0px;
+}
+
+.stat-card {
+    background: #fff;
+    border-radius: 16px;
+    
+    text-align: center;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+.stat-card h4 {
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.stat-card h2 {
+    font-size: 32px;
+    margin: 10px 0;
+}
+
+.status {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.status.green {
+    color: #2ecc71;
+    background: white;
+}
+
+.stat-card p {
+    font-size: 13px;
+    margin-top: 15px;
+    color: #333;
+}
+
+/* Circular percentage */
+.circle {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    margin: 15px auto;
+    background: conic-gradient(#2ecc71 0deg 324deg, #eee 324deg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.circle span {
+    background: #fff;
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+/* Recent Grades Section */
+.recent-grades {
+    margin-top: 35px;
+    background: #fff;
+    padding: 25px;
+   
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+    margin-left: 50px;
+    margin-right: 50px;
+}
+
+.recent-grades h3 {
+    margin-bottom: 20px;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+/* Table layout */
+.grades-table {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.grades-row {
+    display: grid;
+    grid-template-columns: 1.5fr 2fr 1.5fr 1fr 1fr;
+    align-items: center;
+    background: #fff;
+    padding: 14px 18px;
+    border-radius: 10px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+    font-size: 14px;
+}
+
+.grades-row.header {
+    background: #f3f3f3;
+    font-weight: 600;
+    box-shadow: none;
+}
+
+/* Grade badge */
+.grade {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+}
+
+.grade.green {
+    background: #2ecc71;
+    color: #000;
+}

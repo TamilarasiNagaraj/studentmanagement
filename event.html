@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Management System</title>
+
+    <!-- Open Sans -->
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="dash.css">
+    <link rel="stylesheet" href="event.css">
+</head>
+<body>
+
+<!-- Top Header -->
+<header class="top-header">
+    Comprehensive student management system
+</header>
+
+<!-- Wrapper -->
+<div class="header-wrapper">
+
+    <!-- Logo on border -->
+    <div class="logo-circle center-logo">
+        <img src="Images/img17.jpg" alt="Edu manage">
+        <span>Edu manage</span>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <ul class="nav-links">
+            <li><a href="home.html" >Home</a></li>
+            <li><a href="dash.html">Dashboard</a></li>
+            <li><a href="course.html">Course</a></li>
+            <li><a href="session.html">Sessions</a></li>
+            <li><a href="event.html" class="active">Events</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="about.html">About Us</a></li>
+        </ul>
+
+        
+       <div class="nav-right">
+    <i class="bi bi-bell nav-icon" id="bellIcon"></i>
+    <div class="bell-popup" id="bellPopup">
+    <span class="popup-close" id="popupClose">&times;</span>
+
+    <p class="popup-title">Attendance Alert:</p>
+    <p class="popup-text">
+        "Your attendance has fallen below 75%. Please attend upcoming classes regularly."
+    </p>
+
+    <p class="popup-title">Event Notification:</p>
+    <p class="popup-text">
+        "Cultural Fest 2025 registrations are now open! Join before Nov 10th."
+    </p>
+</div>
+    <i class="bi bi-headset nav-icon"></i>
+<div class="user-profile">
+        <img src="Images/img50.jpg" alt="User" id="profilePic" >
+         <div class="dropdown" id="dropdownMenu">
+  <div class="dropdown-header">My Profile</div>
+
+  <a href="myaccount.html">
+    <i class="bi bi-person"></i>
+    Accounts
+  </a>
+
+  <a href="home.html">
+    <i class="bi bi-house-door"></i>
+    Home
+  </a>
+
+  <a href="dash.html">
+    <i class="bi bi-speedometer2"></i>
+    Dashboard
+  </a>
+
+  <a href="event.html">
+    <i class="bi bi-calendar-event"></i>
+    Events
+  </a>
+
+  <a href="finance.html">
+    <i class="bi bi-bar-chart"></i>
+    Finance
+  </a>
+
+  <!-- LOGOUT BUTTON -->
+  <button class="logout-btn" onclick="logoutUser()">
+    <i class="bi bi-box-arrow-right"></i>
+    Logout
+  </button>
+</div>
+   
+
+        <span>Ravi</span>
+        <i class="bi bi-caret-down-fill"></i>
+
+       
+
+    
+    
+</div>
+   
+    </nav>
+
+</div>
+
+
+
+
+<div class="events-layout">
+
+  <!-- LEFT EVENT CARDS -->
+  <div class="cards-grid">
+
+    <div class="event-card">
+      <img src="Images/img275.jpg">
+      <div class="card-body">
+        <h3>Science Exhibition 2025</h3>
+        <p>March,14,2025</p>
+        <span>10:00 AM - 4:00 PM</span>
+      </div>
+    </div>
+
+    <div class="event-card">
+      <img src="Images/img333.jpg">
+      <div class="card-body">
+        <h3>Science Exhibition 2025</h3>
+        <p>March,14,2025</p>
+        <span>10:00 AM - 4:00 PM</span>
+      </div>
+    </div>
+
+    <div class="event-card">
+      <img src="Images/img402.jpg">
+      <div class="card-body">
+        <h3>Science Exhibition 2025</h3>
+        <p>March,14,2025</p>
+        <span>10:00 AM - 4:00 PM</span>
+      </div>
+    </div>
+
+    <div class="event-card">
+      <img src="Images/img460.jpg">
+      <div class="card-body">
+        <h3>Science Exhibition 2025</h3>
+        <p>March,14,2025</p>
+        <span>10:00 AM - 4:00 PM</span>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- RIGHT SIDE -->
+  <div class="right-panel">
+
+    <!-- CALENDAR -->
+    <div class="calendar-box">
+      <div class="cal-header">
+        <span>&lt;</span>
+        <h3>April 2025</h3>
+        <span>&gt;</span>
+      </div>
+
+      <div class="cal-days">
+        <span>Sun</span><span>Mon</span><span>Tue</span>
+        <span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span>
+      </div>
+
+      <div class="cal-dates">
+        <span>1</span><span class="active">2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span>
+        <span>8</span><span>9</span><span>10</span><span>11</span><span>12</span><span>13</span><span>14</span>
+        <span>15</span><span>16</span><span>17</span><span>18</span><span>19</span><span>20</span><span>21</span>
+        <span>22</span><span>23</span><span>24</span><span>25</span><span>26</span><span>27</span><span>28</span>
+        <span>29</span><span>30</span><span>31</span>
+      </div>
+
+      <button>View All Events</button>
+    </div>
+
+    <!-- IMAGE -->
+    <div class="kids-img">
+      <img src="Images/img61.jpg">
+    </div>
+
+  </div>
+
+</div>
+
+<!--Footer-->
+<footer class="footer">
+    <div class="footer-top">
+
+        <!-- LEFT -->
+        <div class="footer-col brand">
+            <div class="brand-row">
+                <img src="Images/log.png" alt="EduManage Logo">
+                <h3>EduManage</h3>
+            </div>
+            <p>
+                Modern student management system for
+                educational institutions.
+            </p>
+        </div>
+
+        <!-- MIDDLE 1 -->
+        <div class="footer-col">
+            <h4>Home</h4>
+            <ul>
+                <li><a href="#">Dashboard</a></li>
+                <li><a href="#">Contact</a></li>
+                <li><a href="#">About us</a></li>
+                <li><a href="#">Event</a></li>
+            </ul>
+        </div>
+
+        <!-- MIDDLE 2 -->
+        <div class="footer-col">
+            <h4>Support</h4>
+            <ul>
+                <li><a href="#">Help Center</a></li>
+                <li><a href="#">FAQ</a></li>
+                <li><a href="#">Status</a></li>
+            </ul>
+        </div>
+
+        <!-- RIGHT -->
+        <div class="footer-col">
+            <h4>Follow Us On :</h4>
+            <div class="social-icons">
+                <a href="#"><i class="bi bi-youtube"></i></a>
+                <a href="#"><i class="bi bi-google"></i></a>
+                <a href="#"><i class="bi bi-facebook"></i></a>
+                <a href="#"><i class="bi bi-twitter"></i></a>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- DIVIDER -->
+    <div class="footer-divider"></div>
+
+    <!-- BOTTOM -->
+    <div class="footer-bottom">
+        © 2025 EduManage. All rights reserved.
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
